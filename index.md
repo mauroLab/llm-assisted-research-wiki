@@ -1,6 +1,6 @@
 # Research Wiki — Index
 
-> Last updated: YYYY-MM-DD
+> Last updated: 2026-07-12
 
 ---
 
@@ -18,42 +18,45 @@ The index is organized in four layers:
 
 ## Concept Clusters
 
-### Cluster A — [Cluster Name]
-*[One-sentence description of what this cluster covers.]*
-**Core pages:** [Concept A](wiki/concepts/concept-a.md) · [Concept B](wiki/concepts/concept-b.md) · [Concept C](wiki/concepts/concept-c.md)
-**Synthesis:** [Synthesis Title](wiki/syntheses/synthesis-name.md) *(if one exists)*
-**Key authors:** Author A, Author B, Author C
+### Cluster A — Eco-Semiotics & Acoustic Ontology
+*How ecosystem sound is theorized as a meaningful and relational world-structure rather than a neutral backdrop.*
+**Core pages:** [Structural Isomorphism](wiki/concepts/structural-isomorphism.md) · [Biosemiotics](wiki/concepts/biosemiotics.md) · [Acoustemology](wiki/concepts/acoustemology.md) · [Umwelt](wiki/concepts/umwelt.md)
+**Key authors:** Gregory Bateson, Jakob von Uexküll, Yuri Lotman, Steven Feld
 
-- [Concept A](wiki/concepts/concept-a.md) — One-line description. Key thinker: X.
-- [Concept B](wiki/concepts/concept-b.md) — One-line description. Key thinkers: X, Y.
-
----
-
-### Cluster B — [Cluster Name]
-*[One-sentence description.]*
-**Core pages:** [Concept D](wiki/concepts/concept-d.md) · [Concept E](wiki/concepts/concept-e.md)
-**Key authors:** Author D, Author E
-
-- [Concept D](wiki/concepts/concept-d.md) — One-line description. Key thinker: X.
-- [Concept E](wiki/concepts/concept-e.md) — One-line description. Key thinker: Y.
+- [Structural Isomorphism](wiki/concepts/structural-isomorphism.md) — The claim that ecological and cultural forms may share a deeper topology of pattern.
+- [Biosemiotics](wiki/concepts/biosemiotics.md) — Meaning-making as a property of living and ecological relations.
+- [Acoustemology](wiki/concepts/acoustemology.md) — Sound as an epistemological and relational way of knowing the world.
 
 ---
 
-### Cluster C — [Cluster Name]
-*[One-sentence description.]*
-**Core pages:** [Concept F](wiki/concepts/concept-f.md) · [Concept G](wiki/concepts/concept-g.md)
-**Key authors:** Author F, Author G
+### Cluster B — Ecoacoustic Methods & Soundscape Pattern
+*Field-method and measurement frames for understanding ecological sound as emergent, structured, and analyzable.*
+**Core pages:** [Soundscape Ecology](wiki/concepts/soundscape-ecology.md) · [Acoustic Niche Hypothesis](wiki/concepts/acoustic-niche-hypothesis.md) · [Self-Similarity](wiki/concepts/self-similarity.md) · [1/f Noise](wiki/concepts/one-over-f-noise.md)
+**Key authors:** Bernie Krause, Almo Farina, Stuart Gage, Richard Voss, John Clarke
 
-- [Concept F](wiki/concepts/concept-f.md) — One-line description. Key thinker: X.
+- [Soundscape Ecology](wiki/concepts/soundscape-ecology.md) — The ecological study of distributed sonic environments.
+- [Acoustic Niche Hypothesis](wiki/concepts/acoustic-niche-hypothesis.md) — The partitioning of acoustic space by ecological agents.
+- [Self-Similarity](wiki/concepts/self-similarity.md) — Recurrence of organization across scales in ecological and musical systems.
 
 ---
 
-### Cluster D — [Cluster Name]
-*[One-sentence description.]*
-**Core pages:** [Concept H](wiki/concepts/concept-h.md) · [Concept I](wiki/concepts/concept-i.md)
-**Key authors:** Author H, Author I
+### Cluster C — Zoomusicology & Cross-Species Sonic Form
+*Questions of homology, analogy, and musicality across animal and human sound-making.*
+**Core pages:** [Zoomusicology](wiki/concepts/zoomusicology.md) · [Structural Isomorphism](wiki/concepts/structural-isomorphism.md) · [Acoustic Niche Hypothesis](wiki/concepts/acoustic-niche-hypothesis.md)
+**Key authors:** François-Bernard Mâche, Dario Martinelli, Hollis Taylor, Steven Feld
 
-- [Concept H](wiki/concepts/concept-h.md) — One-line description. Key thinker: X.
+- [Zoomusicology](wiki/concepts/zoomusicology.md) — Comparative work on animal sound and human musical organization.
+- [Structural Isomorphism](wiki/concepts/structural-isomorphism.md) — The bridge concept between ecological sound and cultural form.
+
+---
+
+### Cluster D — Mathematical Complexity & Scale-Free Dynamics
+*The statistical and mathematical language for recurrent patterns across ecological and cultural systems.*
+**Core pages:** [Self-Similarity](wiki/concepts/self-similarity.md) · [Fractal Geometry](wiki/concepts/fractal-geometry.md) · [1/f Noise](wiki/concepts/one-over-f-noise.md) · [Self-Organized Criticality](wiki/concepts/self-organized-criticality.md)
+**Key authors:** Benoit Mandelbrot, Per Bak, Richard Voss, John Clarke
+
+- [Fractal Geometry](wiki/concepts/fractal-geometry.md) — Geometry of recursive and self-similar pattern.
+- [Self-Organized Criticality](wiki/concepts/self-organized-criticality.md) — A mechanism for generating scale-free dynamics in complex systems.
 
 ---
 
@@ -65,14 +68,26 @@ _No pages yet. Syntheses are added when a cluster of related pages has enough so
 
 ## Authors
 
-### [Author Group A — e.g., Continental Philosophy]
-- [Author Name](wiki/authors/author-name.md) — One-line description of their relevance.
+### Eco-Semiotics & Philosophy of Mind
+- [Gregory Bateson](wiki/authors/gregory-bateson.md) — Pattern and ecological mind.
+- [Jakob von Uexküll](wiki/authors/jakob-von-uxkull.md) — Umwelt and organism-specific worlds.
+- [Yuri Lotman](wiki/authors/yuri-lotman.md) — Semiosphere and cultural sign ecology.
 
-### [Author Group B — e.g., Posthumanism & STS]
-- [Author Name](wiki/authors/author-name.md) — One-line description.
+### Sound & Acoustic Anthropology
+- [Steven Feld](wiki/authors/steven-feld.md) — Acoustemology and sonic ways of knowing.
+- [R. Murray Schafer](wiki/authors/r-murray-schafer.md) — Soundscape foundations and acoustic ecology.
 
-### [Author Group C — e.g., Domain-specific]
-- [Author Name](wiki/authors/author-name.md) — One-line description.
+### Ecoacoustics & Field Methods
+- [Bernie Krause](wiki/authors/bernie-krause.md) — Acoustic niche and soundscape ecology.
+- [Almo Farina](wiki/authors/almo-farina.md) — Soundscape ecology field methods.
+- [Stuart Gage](wiki/authors/stuart-gage.md) — Ecological acoustics and acoustic niche research.
+
+### Zoomusicology & Complexity
+- [François-Bernard Mâche](wiki/authors/francois-bernard-mache.md) — Music, myth, and nature.
+- [Dario Martinelli](wiki/authors/dario-martinelli.md) — Homology over analogy in animal-human sonic comparison.
+- [Hollis Taylor](wiki/authors/hollis-taylor.md) — Birdsong transcription and environmental sound practice.
+- [Benoit Mandelbrot](wiki/authors/benoit-mandelbrot.md) — Fractal geometry of natural form.
+- [Per Bak](wiki/authors/per-bak.md) — Self-organized criticality.
 
 ---
 
@@ -84,7 +99,7 @@ _No pages yet._
 
 ## Source Notes
 
-_No pages yet._
+- [Research Map: Eco-Acoustic Structural Isomorphism](wiki/source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
 
 ---
 
