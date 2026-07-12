@@ -442,7 +442,7 @@ These rules apply whenever creating or updating any page:
 
 ## Domain Context
 
-Mauro's research is rooted in Continental philosophy of science and technology, music composition, and new music studies. Understanding this context is essential for correct interpretation of sources.
+Mauro's research is rooted in an interdisciplinary line of thought based on dissipative structures, interaction, complex systems, and semiotics. It can be characterized as a philosophy of self-organization and meaning. It bridges the gap between physics and human sciences by proposing that systems evolve through both energy consumption and information processing. This approach treats the universe not as a machine, but as a dynamic process. It's a framework where order emerges from interaction, and where systems use signs and meaning to adapt and survive far from equilibrium. Understanding this context is essential for correct interpretation of sources.
 
 ### Core Research Areas
 - **Posthuman music** — how posthumanism reframes the human in musical performance and composition
