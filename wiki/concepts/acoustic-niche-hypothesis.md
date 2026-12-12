@@ -15,6 +15,7 @@ The Acoustic Niche Hypothesis (ANH) proposes that different species evolve to vo
 
 ## Key Thinkers
 
+- [Jérôme Sueur](../authors/jerome-sueur.md) — uses acoustic partitioning as the premise for measuring diversity from chorus heterogeneity.
 - [Bernie Krause](../authors/bernie-krause.md) — Krause is the principal figure associated with the acoustic niche hypothesis in ecoacoustics.
 - [Stuart Gage](../authors/stuart-gage.md) — Gage is associated with the development of the ANH in ecological sound studies.
 
@@ -29,10 +30,12 @@ The Acoustic Niche Hypothesis (ANH) proposes that different species evolve to vo
 ## Source Support
 
 Sources in the wiki that discuss this concept:
+- [Sueur et al. 2008 — Rapid Acoustic Survey for Biodiversity Appraisal](../source-notes/sueur-2008-rapid-acoustic-survey-biodiversity.md) — "Acoustic space is a single resource that has to be shared by competitive singing species" (p. 2); partitioning should increase heterogeneity, more in stable than in perturbed communities.
 - [Research Map: Eco-Acoustic Structural Isomorphism](../source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
 
 ## Open Questions
 
+- Sueur et al. (2008) predict partitioning is stronger in stable communities; can a loss of partitioning serve as an early indicator of degradation at the poles?
 - Is the acoustic niche best understood as evolutionary optimization or as an emergent property of ecological interaction?
 - How should the concept be translated from animal communication to human cultural sound design?
 
