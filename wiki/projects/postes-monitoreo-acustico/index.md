@@ -34,6 +34,8 @@ Building the field-methods section of the wiki from a curated reading list (`fue
 ## Notes
 - Decide whether poles carry a camera as well as a recorder (see paired monitoring page).
 - Indices predict sound diversity, not individuals: population counts will need species classification + density methods on top of indices.
+- Buxton et al. 2018b warn indices may be unreliable in high-biodiversity equatorial regions: plan a local ground-truthing (manual annotation) sub-study before relying on indices.
+- Storage idea from the same paper: calibrated 1-s one-third-octave SPL summaries are far lighter than WAV, but lose fast impulsive sounds (insects).
 - Deployment questions open after Buxton 2018: co-location distance, clock sync, schedules, storage.
 
 ## Tags

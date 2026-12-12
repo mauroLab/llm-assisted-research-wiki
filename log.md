@@ -38,3 +38,9 @@ _Actions: setup, ingest, query, lint, maintenance_
 - PAGE NEEDED: Random forest (as an analysis method) — mentioned in buxton-2018-efficacy-acoustic-indices-biodiversity
 - PAGE NEEDED: Jérôme Sueur; Megan F. McKenna (NPS Natural Sounds) — mentioned in acoustic-indices / source note
 - GAP IDENTIFIED: debate page "Do acoustic indices measure biodiversity?" — needs Alcocer et al. 2022 and Bradfer-Lawrence et al. 2019 to frame.
+
+## [2026-12-12] maintenance | Verify Buxton et al. 2018 (Conservation Biology) against PDF
+- Added raw PDF provided by Mauro: `raw/articles/buxton-2018-efficacy-acoustic-indices-biodiversity.pdf`; updated pointer file.
+- Verified all quotes and page numbers; added one quote (p. 1182) on high-biodiversity equatorial regions.
+- Resolved flags: site count (51 recorded vs 43 in abstract; likely 27+9+7 analysed, inference) and R² (Table 1 cross-validated 0.78–0.86 vs in-model 0.94–0.97; abstract MSE ≤170.2 inconsistent with Table 1). Both are inconsistencies in the paper itself.
+- Updated: source note (methods, results, review figures), acoustic-indices, projects/postes-monitoreo-acustico.

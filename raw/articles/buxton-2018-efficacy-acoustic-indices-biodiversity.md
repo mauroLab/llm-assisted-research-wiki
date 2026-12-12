@@ -6,4 +6,4 @@
 **Open-access copy read for ingest (2026-12-12):** https://angelonilab.colostate.edu/Site/Publications_files/Buxton_et_al-2018-Conservation_Biology.pdf
 **Abstract checked against:** https://www.pubmed.gov/29676813/
 
-**Status:** PDF not downloaded (agent network restrictions). Mauro: please place the PDF here as `buxton-2018-efficacy-acoustic-indices-biodiversity.pdf`.
+**Status:** PDF provided by Mauro on 2026-12-12: `buxton-2018-efficacy-acoustic-indices-biodiversity.pdf` (11 pages).
