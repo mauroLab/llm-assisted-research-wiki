@@ -1,6 +1,6 @@
 # Research Wiki — Index
 
-> Last updated: 2026-07-12
+> Last updated: 2026-12-12
 
 ---
 
@@ -37,6 +37,20 @@ The index is organized in four layers:
 - [Soundscape Ecology](wiki/concepts/soundscape-ecology.md) — The ecological study of distributed sonic environments.
 - [Acoustic Niche Hypothesis](wiki/concepts/acoustic-niche-hypothesis.md) — The partitioning of acoustic space by ecological agents.
 - [Self-Similarity](wiki/concepts/self-similarity.md) — Recurrence of organization across scales in ecological and musical systems.
+- [Acoustic Indices](wiki/concepts/acoustic-indices.md) — Summary measures of soundscape activity as biodiversity proxies (stub).
+- [Anthropogenic Noise](wiki/concepts/anthropogenic-noise.md) — Human sound as an ecological stressor (stub).
+
+---
+
+### Cluster E — Field Monitoring Methods (PAM & Camera Traps)
+*How sensors in the field detect animals and human disturbance, and how to turn detections into counts and trends. Methods section for the Postes de monitoreo acústico project.*
+**Core pages:** [Passive Acoustic Monitoring](wiki/methods/passive-acoustic-monitoring.md) · [Camera Trapping](wiki/methods/camera-trapping.md) · [Paired Camera–Acoustic Monitoring](wiki/methods/paired-camera-acoustic-monitoring.md) · [Detection Probability](wiki/concepts/detection-probability.md)
+**Key authors:** Rachel T. Buxton
+
+- [Passive Acoustic Monitoring](wiki/methods/passive-acoustic-monitoring.md) — Autonomous recorders in the field (stub).
+- [Camera Trapping](wiki/methods/camera-trapping.md) — Triggered cameras for terrestrial wildlife (stub).
+- [Paired Camera–Acoustic Monitoring](wiki/methods/paired-camera-acoustic-monitoring.md) — Co-deployed sensors that compensate for each other's detection biases.
+- [Detection Probability](wiki/concepts/detection-probability.md) — Imperfect detection and occupancy (stub).
 
 ---
 
@@ -81,6 +95,7 @@ _No pages yet. Syntheses are added when a cluster of related pages has enough so
 - [Bernie Krause](wiki/authors/bernie-krause.md) — Acoustic niche and soundscape ecology.
 - [Almo Farina](wiki/authors/almo-farina.md) — Soundscape ecology field methods.
 - [Stuart Gage](wiki/authors/stuart-gage.md) — Ecological acoustics and acoustic niche research.
+- [Rachel T. Buxton](wiki/authors/rachel-buxton.md) — Noise ecology; paired camera–acoustic monitoring; acoustic indices.
 
 ### Zoomusicology & Complexity
 - [François-Bernard Mâche](wiki/authors/francois-bernard-mache.md) — Music, myth, and nature.
@@ -100,9 +115,10 @@ _No pages yet._
 ## Source Notes
 
 - [Research Map: Eco-Acoustic Structural Isomorphism](wiki/source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
+- [Buxton et al. 2018 — Pairing camera traps and acoustic recorders to monitor the ecological impact of human disturbance](wiki/source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
 
 ---
 
 ## Projects
 
-_No pages yet._
+- [Postes de monitoreo acústico](wiki/projects/postes-monitoreo-acustico/index.md) — Acoustic monitoring poles: design, deployment, counts and temporal change.

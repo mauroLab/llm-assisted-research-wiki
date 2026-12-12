@@ -11,3 +11,19 @@ _Actions: setup, ingest, query, lint, maintenance_
 - Seeded concept pages for structural isomorphism, biosemiotics, acoustemology, semiosphere, self-similarity, acoustic niche hypothesis, zoomusicology, soundscape ecology, Umwelt, 1/f noise, self-organized criticality, and fractal geometry
 - Seeded author pages for Gregory Bateson, Jakob von Uexküll, Yuri Lotman, Steven Feld, Bernie Krause, Almo Farina, Stuart Gage, François-Bernard Mâche, Dario Martinelli, R. Murray Schafer, Hollis Taylor, Benoit Mandelbrot, Per Bak, Richard Voss, and John Clarke
 - Updated the index to expose the new research-map cluster and source-note entry
+
+## [2026-12-12] ingest | Pairing camera traps and acoustic recorders to monitor the ecological impact of human disturbance | Buxton, Lendrum, Crooks & Wittemyer, 2018
+- Raw: created pointer file `raw/articles/buxton-2018-pairing-camera-traps-acoustic-recorders.md` (PDF could not be downloaded from the agent environment; read from the open-access copy). PDF to be added by Mauro.
+- Created source note: [wiki/source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md](wiki/source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
+- Created method pages (first pages in `wiki/methods/`): passive-acoustic-monitoring (stub), camera-trapping (stub), paired-camera-acoustic-monitoring
+- Created concept pages: detection-probability (stub), anthropogenic-noise (stub), acoustic-indices (stub)
+- Created author page: rachel-buxton
+- Created project page: wiki/projects/postes-monitoreo-acustico/index.md (stub); added the project to the CLAUDE.md projects table
+- Updated: soundscape-ecology (source support, related, methods links), acoustic-niche-hypothesis (related concepts), index.md (new Cluster E, author, source note, project)
+- No syntheses exist yet; none updated.
+- Quotes in the source note come from machine-extracted text; verify against the PDF.
+- PAGE NEEDED: Darryl MacKenzie / James Nichols (occupancy modelling) — mentioned in detection-probability
+- PAGE NEEDED: Bryan Pijanowski — cited for soundscape ecology definition in Buxton et al. 2018
+- PAGE NEEDED: Patrick E. Lendrum, Kevin R. Crooks, George Wittemyer — co-authors (low priority)
+- GAP IDENTIFIED: no deployment protocol (co-location distance, clock sync, schedules) in the wiki yet; candidate source: "Implications of the scale of detection for inferring co-occurrence patterns from paired camera traps and acoustic recorders" (Conservation Biology, 2024, doi 10.1111/cobi.14218)
+- NOTE: a different Buxton et al. 2018 paper, "Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity" (Conservation Biology), is a candidate for the acoustic-indices page; not ingested.
