@@ -4,7 +4,7 @@ type: concept
 tags: [acoustic-niche, ecoacoustics, soundscape]
 related: [soundscape-ecology, self-similarity, zoomusicology, structural-isomorphism]
 created: 2026-07-12
-updated: 2026-07-12
+updated: 2026-12-12
 ---
 
 # Acoustic Niche Hypothesis
@@ -23,6 +23,8 @@ The Acoustic Niche Hypothesis (ANH) proposes that different species evolve to vo
 - [Soundscape Ecology](../concepts/soundscape-ecology.md) — the acoustic niche is one of the key ecological mechanisms that structure soundscapes.
 - [Self-Similarity](../concepts/self-similarity.md) — acoustic partitioning produces measurable patterning across scales.
 - [Zoomusicology](../concepts/zoomusicology.md) — the hypothesis provides one of the clearest ecological foundations for thinking about music-like organization in nature.
+- [Anthropogenic Noise](../concepts/anthropogenic-noise.md) — human noise intrudes on partitioned acoustic space.
+- [Acoustic Indices](../concepts/acoustic-indices.md) — several indices operationalize acoustic partitioning.
 
 ## Source Support
 

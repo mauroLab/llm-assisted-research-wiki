@@ -64,6 +64,7 @@ LLM-maintained markdown pages. Subfolders by page type:
 | `wiki/projects/assemblage-theory-for-music/` | DeLanda/Deleuze-Guattari assemblage theory adapted to musical analysis |
 | `wiki/projects/your-inner-octopus/` | Working title project — check project page for current description |
 | `wiki/projects/lectures-seminars/` | Prep and documentation for lectures and seminars |
+| `wiki/projects/postes-monitoreo-acustico/` | Acoustic monitoring poles: design, deployment plan, population counts and temporal ecoacoustic change |
 
 ### outputs/
 Finished deliverables. Never edited by the agent unless explicitly asked.
