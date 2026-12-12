@@ -15,6 +15,7 @@ Soundscape ecology studies the relationships among sound sources, habitats, and 
 
 ## Key Thinkers
 
+- [Jérôme Sueur](../authors/jerome-sueur.md) — originator of community-level acoustic indices.
 - [Bernie Krause](../authors/bernie-krause.md) — Krause is central to ecoacoustic thinking about habitat sound and acoustic organization.
 - [Almo Farina](../authors/almo-farina.md) — Farina is a major figure in soundscape ecology and its field methods.
 
@@ -25,6 +26,10 @@ Soundscape ecology studies the relationships among sound sources, habitats, and 
 - [Biosemiotics](../concepts/biosemiotics.md) — both realms insist that ecological organization is meaningful and relational.
 - [Acoustic Indices](../concepts/acoustic-indices.md) — summary measures of soundscape activity used in monitoring.
 - [Anthropogenic Noise](../concepts/anthropogenic-noise.md) — the human component of the soundscape, treated as an ecological stressor.
+
+## Key Measurement Approaches
+
+- Community-level acoustic indices, beginning with acoustic entropy and dissimilarity ([Sueur et al. 2008](../source-notes/sueur-2008-rapid-acoustic-survey-biodiversity.md)), which hypothesize that intact communities approach an "acoustic homeostasis".
 
 ## Related Methods
 
@@ -37,6 +42,7 @@ Sources in the wiki that discuss this concept:
 - [Research Map: Eco-Acoustic Structural Isomorphism](../source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md) — cites Pijanowski et al. (2011): soundscape ecology examines all sounds emanating from a given landscape.
 - [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md) — tests whether soundscape summaries (indices) predict biological sound diversity.
+- [Sueur et al. 2008 — Rapid Acoustic Survey for Biodiversity Appraisal](../source-notes/sueur-2008-rapid-acoustic-survey-biodiversity.md)
 
 ## Open Questions
 

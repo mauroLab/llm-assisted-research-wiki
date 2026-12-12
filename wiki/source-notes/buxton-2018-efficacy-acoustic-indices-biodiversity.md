@@ -42,6 +42,7 @@ A literature review of [acoustic indices](../concepts/acoustic-indices.md) plus 
 **Authors:** [Rachel T. Buxton](../authors/rachel-buxton.md)
 **Debates:** none yet — candidate: *Do acoustic indices measure biodiversity?* (with Alcocer et al. 2022 meta-analysis)
 **Related source notes:** [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](buxton-2018-pairing-camera-traps-acoustic-recorders.md) (same lead author and group; that review cites this paper for indices that "reflect bioacoustic activity")
+- [Sueur et al. 2008 — Rapid Acoustic Survey for Biodiversity Appraisal](sueur-2008-rapid-acoustic-survey-biodiversity.md) — origin of the entropy and dissimilarity indices tested here (spectral/temporal entropy; β indices).
 **Projects:** [Postes de monitoreo acústico](../projects/postes-monitoreo-acustico/index.md)
 
 ## Direct Quotes

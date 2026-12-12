@@ -38,6 +38,7 @@ A short review arguing that [camera trapping](../methods/camera-trapping.md) and
 **Authors:** [Rachel T. Buxton](../authors/rachel-buxton.md)
 **Debates:** none yet
 **Related source notes:** [Research Map: Eco-Acoustic Structural Isomorphism](mauro-2026-research-map-eco-acoustic-structural-isomorphism.md) — that note insists that monitoring methods shape what can be seen in the data; Buxton et al. make the same point at the level of device choice (each sensor has its own detection bias).
+- [Sueur et al. 2008 — Rapid Acoustic Survey for Biodiversity Appraisal](sueur-2008-rapid-acoustic-survey-biodiversity.md) — origin of the entropy and dissimilarity indices mentioned here in passing.
 **Projects:** [Postes de monitoreo acústico](../projects/postes-monitoreo-acustico/index.md)
 
 ## Direct Quotes

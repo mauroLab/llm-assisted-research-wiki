@@ -44,3 +44,15 @@ _Actions: setup, ingest, query, lint, maintenance_
 - Verified all quotes and page numbers; added one quote (p. 1182) on high-biodiversity equatorial regions.
 - Resolved flags: site count (51 recorded vs 43 in abstract; likely 27+9+7 analysed, inference) and R² (Table 1 cross-validated 0.78–0.86 vs in-model 0.94–0.97; abstract MSE ≤170.2 inconsistent with Table 1). Both are inconsistencies in the paper itself.
 - Updated: source note (methods, results, review figures), acoustic-indices, projects/postes-monitoreo-acustico.
+
+## [2026-12-12] ingest | Rapid Acoustic Survey for Biodiversity Appraisal | Sueur, Pavoine, Hamerlynck & Duvail, 2008
+- Raw: `raw/articles/sueur-2008-rapid-acoustic-survey-biodiversity.pdf` (PDF provided by Mauro). Quotes verified against it.
+- Created source note: [wiki/source-notes/sueur-2008-rapid-acoustic-survey-biodiversity.md](wiki/source-notes/sueur-2008-rapid-acoustic-survey-biodiversity.md)
+- Created author page: jerome-sueur
+- Updated: acoustic-indices (new section on H and D), passive-acoustic-monitoring, acoustic-niche-hypothesis (source support + open question), soundscape-ecology, anthropogenic-noise, both Buxton 2018 source notes (related source notes), projects/postes-monitoreo-acustico, index.md (Clusters B and E, authors, source notes)
+- No syntheses exist yet; none updated. Candidate synthesis once Bradfer-Lawrence 2019 and Alcocer 2022 are in: "Acoustic indices as biodiversity proxies".
+- FLAG: field test has one spot per forest; spots differ in altitude (41 m vs 575 m), not discussed by the authors.
+- PAGE NEEDED: Shannon entropy / information theory (Shannon & Weaver 1949) — mentioned in sueur-2008 source note; strong link to Mauro's domain context
+- PAGE NEEDED: Sandrine Pavoine — co-author, diversity measurement (low priority)
+- PAGE NEEDED: seewave (R package) — candidate methods/tools page
+- GAP IDENTIFIED: "acoustic homeostasis" (Sueur et al. 2008) has no concept page; possible bridge to self-organization themes
