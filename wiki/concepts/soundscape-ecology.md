@@ -36,6 +36,7 @@ Soundscape ecology studies the relationships among sound sources, habitats, and 
 Sources in the wiki that discuss this concept:
 - [Research Map: Eco-Acoustic Structural Isomorphism](../source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md) — cites Pijanowski et al. (2011): soundscape ecology examines all sounds emanating from a given landscape.
+- [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md) — tests whether soundscape summaries (indices) predict biological sound diversity.
 
 ## Open Questions
 

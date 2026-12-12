@@ -27,3 +27,14 @@ _Actions: setup, ingest, query, lint, maintenance_
 - PAGE NEEDED: Patrick E. Lendrum, Kevin R. Crooks, George Wittemyer — co-authors (low priority)
 - GAP IDENTIFIED: no deployment protocol (co-location distance, clock sync, schedules) in the wiki yet; candidate source: "Implications of the scale of detection for inferring co-occurrence patterns from paired camera traps and acoustic recorders" (Conservation Biology, 2024, doi 10.1111/cobi.14218)
 - NOTE: a different Buxton et al. 2018 paper, "Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity" (Conservation Biology), is a candidate for the acoustic-indices page; not ingested.
+
+## [2026-12-12] ingest | Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity | Buxton, McKenna, Clapp, Meyer, Stabenau, Angeloni, Crooks & Wittemyer, 2018
+- Raw: created pointer file `raw/articles/buxton-2018-efficacy-acoustic-indices-biodiversity.md` (read from open-access copy; PDF to be added by Mauro).
+- Created source note: [wiki/source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md](wiki/source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md)
+- Expanded: acoustic-indices (from stub to partial treatment)
+- Updated: passive-acoustic-monitoring, soundscape-ecology, anthropogenic-noise, rachel-buxton, projects/postes-monitoreo-acustico, index.md
+- No syntheses exist yet; none updated.
+- FLAG: numeric inconsistencies in extracted text (site count 43 vs. listed sites; Table 1 R² vs. abstract R²). Verify against PDF.
+- PAGE NEEDED: Random forest (as an analysis method) — mentioned in buxton-2018-efficacy-acoustic-indices-biodiversity
+- PAGE NEEDED: Jérôme Sueur; Megan F. McKenna (NPS Natural Sounds) — mentioned in acoustic-indices / source note
+- GAP IDENTIFIED: debate page "Do acoustic indices measure biodiversity?" — needs Alcocer et al. 2022 and Bradfer-Lawrence et al. 2019 to frame.

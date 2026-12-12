@@ -17,12 +17,15 @@ Human-generated sound (traffic, aircraft, industry, energy development, gunfire)
 ## Key Thinkers
 - [Rachel T. Buxton](../authors/rachel-buxton.md) — proposes measuring sound pressure levels together with observed behaviour via paired sensors.
 
+- Noise also degrades acoustic-index estimates of biodiversity: anthropogenic sounds increased model error for sound diversity and total sound counts (Buxton et al. 2018b).
+
 ## Related Concepts
 - [Acoustic Niche Hypothesis](acoustic-niche-hypothesis.md) — noise occupies acoustic space that animals partition.
 - [Soundscape Ecology](soundscape-ecology.md) — noise as the anthropophony component of a soundscape.
 
 ## Source Support
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
+- [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md)
 
 ## Open Questions
 - Should the poles log calibrated sound pressure levels as well as raw audio?

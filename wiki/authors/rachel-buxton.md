@@ -14,7 +14,7 @@ Conservation ecologist; at the time of the 2018 review she was at Colorado State
 
 ## Key Works
 - *Pairing camera traps and acoustic recorders to monitor the ecological impact of human disturbance* (2018, with Lendrum, Crooks, Wittemyer) — review of combined sensor deployments.
-- *Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity* (2018, *Conservation Biology*) — not yet ingested.
+- *Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity* (2018, *Conservation Biology* 32(5), with McKenna, Clapp, Meyer, Stabenau, Angeloni, Crooks, Wittemyer) — review of 60+ acoustic indices and random-forest test of 36 of them against manual annotation in US parks.
 
 ## Key Concepts
 - [Paired Camera–Acoustic Monitoring](../methods/paired-camera-acoustic-monitoring.md)
@@ -26,6 +26,7 @@ Directly relevant to the design of the acoustic monitoring poles: her work cover
 
 ## Source Support
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
+- [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md)
 
 ## Tags
 `ecoacoustics` `anthropogenic-noise`

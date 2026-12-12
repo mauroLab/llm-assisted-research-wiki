@@ -2,27 +2,40 @@
 title: "Acoustic Indices"
 type: concept
 tags: [acoustic-indices, ecoacoustics, soundscape-ecology, biodiversity-monitoring]
-related: [soundscape-ecology, passive-acoustic-monitoring, acoustic-niche-hypothesis]
+related: [soundscape-ecology, passive-acoustic-monitoring, anthropogenic-noise, acoustic-niche-hypothesis, rachel-buxton]
 created: 2026-12-12
 updated: 2026-12-12
 ---
 
 # Acoustic Indices
 
-> Stub — requires fuller treatment. Mentioned only in passing in Buxton et al. 2018. Planned sources: Sueur et al. 2008, Bradfer-Lawrence et al. 2019, Alcocer et al. 2022, and Buxton et al. 2018 (*Conservation Biology*, "Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity").
+> Partial treatment (one empirical source). Planned sources: Sueur et al. 2008, Bradfer-Lawrence et al. 2019, Alcocer et al. 2022.
 
 ## Definition
-Summary statistics computed over recordings that reflect bioacoustic activity without identifying species. Whether they track biodiversity reliably is contested.
+"A mathematical summary of the distribution of acoustic energy" in a recording (Buxton et al. 2018, *Conservation Biology*), used as a rapid proxy for biological sound activity without identifying species. More than 60 indices exist. Families include alpha (within-recording: e.g., acoustic complexity, entropy, acoustic activity, roughness), beta (between-recording dissimilarity), ratio indices (biophony/anthrophony, soundscape index), and exceedance levels (L10–L90). Whether they track biodiversity is contested.
+
+## What the evidence says so far
+- Combinations of indices in random-forest models predicted sound richness, diversity and counts well in temperate terrestrial sites and poorly in marine sites; single indices are weaker (Buxton et al. 2018b).
+- Most informative in that study: roughness, acoustic activity, acoustic richness.
+- Insect, weather and anthropogenic sounds degrade predictions; saturated soundscapes and fast impulsive sounds are a problem at coarse (1-s, one-third-octave) resolution.
+- Indices predict *sound* diversity, not number of individuals.
+
+## Key Thinkers
+- [Rachel T. Buxton](../authors/rachel-buxton.md) — large-scale test of 36 indices against manual annotation.
 
 ## Related Concepts
-- [Soundscape Ecology](soundscape-ecology.md)
+- [Soundscape Ecology](soundscape-ecology.md) — the frame in which indices were developed.
 - [Acoustic Niche Hypothesis](acoustic-niche-hypothesis.md) — several indices assume frequency/time partitioning.
+- [Anthropogenic Noise](anthropogenic-noise.md) — confounds index-based predictions; some indices (anthrophony ratio) measure it directly.
+- [Passive Acoustic Monitoring](../methods/passive-acoustic-monitoring.md) — the data source.
 
 ## Source Support
-- [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md) (passing mention only)
+- [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md) — main empirical source.
+- [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md) — passing mention.
 
 ## Open Questions
-- Which indices are robust enough to track temporal change at the poles?
+- Which indices are robust enough to track temporal change at the poles, especially in insect- and anuran-rich tropical sites?
+- Can indices computed on-device replace storing raw audio?
 
 ## Tags
-`acoustic-indices` `ecoacoustics`
+`acoustic-indices` `ecoacoustics` `biodiversity-monitoring`

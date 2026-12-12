@@ -17,10 +17,11 @@ Deployment of autonomous recorders that capture the sound of a site without a hu
 ## Outputs and analysis routes
 - Species detections (manual or automated classification).
 - [Acoustic indices](../concepts/acoustic-indices.md) summarizing the soundscape without identifying species.
-- Sound pressure levels as a measure of noise exposure.
+- Sound pressure levels as a measure of noise exposure. Calibrated 1-s one-third-octave SPL is a compact intermediate format from which indices can be computed (Buxton et al. 2018b).
 
 ## Known limitations
 - Imperfect detection: absence in a recording is not absence at the site ([Detection Probability](../concepts/detection-probability.md)).
+- Background sound (insects, rain/wind, human noise) degrades index-based estimates (Buxton et al. 2018b).
 - Data volume: large programmes generate hundreds of terabytes; storage and processing are the main bottleneck (Buxton et al. 2018).
 
 ## Related Methods and Concepts
@@ -30,6 +31,7 @@ Deployment of autonomous recorders that capture the sound of a site without a hu
 
 ## Source Support
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders](../source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
+- [Buxton et al. 2018 — Efficacy of acoustic indices](../source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md) — 36 indices vs. manual annotation; Song Meter deployments in US parks.
 
 ## Relevance to the Postes project
 The pole is, at minimum, a PAM station. Design choices (recorder model, schedule, storage, power) follow from this page.

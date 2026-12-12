@@ -37,14 +37,14 @@ The index is organized in four layers:
 - [Soundscape Ecology](wiki/concepts/soundscape-ecology.md) — The ecological study of distributed sonic environments.
 - [Acoustic Niche Hypothesis](wiki/concepts/acoustic-niche-hypothesis.md) — The partitioning of acoustic space by ecological agents.
 - [Self-Similarity](wiki/concepts/self-similarity.md) — Recurrence of organization across scales in ecological and musical systems.
-- [Acoustic Indices](wiki/concepts/acoustic-indices.md) — Summary measures of soundscape activity as biodiversity proxies (stub).
+- [Acoustic Indices](wiki/concepts/acoustic-indices.md) — Summary measures of soundscape activity as biodiversity proxies; combinations predict terrestrial sound diversity, degraded by noise.
 - [Anthropogenic Noise](wiki/concepts/anthropogenic-noise.md) — Human sound as an ecological stressor (stub).
 
 ---
 
 ### Cluster E — Field Monitoring Methods (PAM & Camera Traps)
 *How sensors in the field detect animals and human disturbance, and how to turn detections into counts and trends. Methods section for the Postes de monitoreo acústico project.*
-**Core pages:** [Passive Acoustic Monitoring](wiki/methods/passive-acoustic-monitoring.md) · [Camera Trapping](wiki/methods/camera-trapping.md) · [Paired Camera–Acoustic Monitoring](wiki/methods/paired-camera-acoustic-monitoring.md) · [Detection Probability](wiki/concepts/detection-probability.md)
+**Core pages:** [Passive Acoustic Monitoring](wiki/methods/passive-acoustic-monitoring.md) · [Acoustic Indices](wiki/concepts/acoustic-indices.md) · [Camera Trapping](wiki/methods/camera-trapping.md) · [Paired Camera–Acoustic Monitoring](wiki/methods/paired-camera-acoustic-monitoring.md) · [Detection Probability](wiki/concepts/detection-probability.md)
 **Key authors:** Rachel T. Buxton
 
 - [Passive Acoustic Monitoring](wiki/methods/passive-acoustic-monitoring.md) — Autonomous recorders in the field (stub).
@@ -116,6 +116,7 @@ _No pages yet._
 
 - [Research Map: Eco-Acoustic Structural Isomorphism](wiki/source-notes/mauro-2026-research-map-eco-acoustic-structural-isomorphism.md)
 - [Buxton et al. 2018 — Pairing camera traps and acoustic recorders to monitor the ecological impact of human disturbance](wiki/source-notes/buxton-2018-pairing-camera-traps-acoustic-recorders.md)
+- [Buxton et al. 2018 — Efficacy of extracting indices from large-scale acoustic recordings to monitor biodiversity](wiki/source-notes/buxton-2018-efficacy-acoustic-indices-biodiversity.md)
 
 ---
 
